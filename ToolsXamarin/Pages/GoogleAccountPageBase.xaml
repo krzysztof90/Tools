@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ToolsXamarin.Pages.GoogleAccountPageBase">
+
+    <ContentPage.ToolbarItems>
+    </ContentPage.ToolbarItems>
+
+    <ContentPage.Content>
+
+        <StackLayout>
+            <StackLayout x:Name="loggedOutLayout">
+                <Button x:Name="reloadButton"
+                Text="Reload (no internet)"
+                Clicked="OnReloadInternetClicked" />
+                <Button Text="Sign in"
+                Clicked="OnGoogleLoginClicked" />
+            </StackLayout>
+
+            <StackLayout x:Name="loggedInLayout">
+                <Label x:Name="labelNameValue" FontSize="Large" />
+                <Label x:Name="labelEmailAddressValue" FontSize="Large" />
+
+                <Button Text="Sign Out"
+                    Clicked="OnGoogleLogoutClicked"></Button>
+            </StackLayout>
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>
